@@ -1,0 +1,5 @@
+threads,tasks,runtime_ms,throughput_tasks_per_sec,avg_latency_us,speedup,efficiency_pct,utilization_pct,task_type,policy
+1,3000,20.964,143102.5,5.98,1.0000,100.00,86.17,CPU_BOUND,FIFO
+2,3000,10.590,283286.1,5.64,1.9796,98.98,81.36,CPU_BOUND,FIFO
+4,3000,10.689,280662.4,7.57,1.9613,49.03,53.59,CPU_BOUND,FIFO
+8,3000,11.859,252972.4,11.74,1.7678,22.10,37.37,CPU_BOUND,FIFO
